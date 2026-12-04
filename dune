@@ -119,6 +119,16 @@
   (pps ppx_expect))
  (libraries shared))
 
+(library
+ (name aoc_2026_01)
+ (modules aoc_2026_01)
+ (inline_tests
+  (deps
+   (file inputs/2026/01.txt)))
+ (preprocess
+  (pps ppx_expect))
+ (libraries shared))
+
 (executable
  (public_name aoc_2025)
  (name aoc_2025)
